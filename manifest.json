@@ -1,0 +1,1527 @@
+{
+ "chapter": 4,
+ "problems": [
+  {
+   "index": 1,
+   "audio": "audio/problem-01.mp3",
+   "duration_sec": 32.32,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f'(x)=\\lim_{h\\to 0}\\dfrac{f(x+h)-f(x)}{h}",
+     "narration_ar": "السؤال بيقول by the definition، يعني ممنوع نستخدم الـ power rule. الـ definition هو limit لفرق خارج القسمة.",
+     "start_sec": 0.0,
+     "duration_sec": 7.96,
+     "line": "السؤال بيقول by the definition، يعني ممنوع نستخدم الـ power rule. الـ definition هو limit لـ difference quotient."
+    },
+    {
+     "katex": "\\dfrac{x^{2}+2xh+h^{2}-x^{2}}{h}",
+     "narration_ar": "نحسب f عند x + h: (x + h) تربيع = x تربيع زائد 2xh زائد h تربيع، ونطرح f(x).",
+     "start_sec": 7.96,
+     "duration_sec": 10.48,
+     "line": "نحسب f عند x plus h: (x plus h) squared equals x squared plus two x h plus h squared، ونطرح f of x."
+    },
+    {
+     "katex": "=\\dfrac{2xh+h^{2}}{h}=2x+h",
+     "narration_ar": "الـ x تربيع بتتشال، وناخد h عامل مشترك، فتتشال مع المقام: يفضل 2x + h.",
+     "start_sec": 18.44,
+     "duration_sec": 8.56,
+     "line": "الـ x squared بتتشال، وناخد h common factor، فتتشال مع الـ denominator: يفضل two x plus h."
+    },
+    {
+     "katex": "f'(x)=2x",
+     "narration_ar": "بعدين الـ limit: h تروح صفر، يفضل 2x، (c).",
+     "start_sec": 27.0,
+     "duration_sec": 5.32,
+     "line": "بعدين الـ limit: h تروح zero، يفضل two x، (c)."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "audio": "audio/problem-02.mp3",
+   "duration_sec": 24.24,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f'(x)=\\lim_{h\\to 0}\\dfrac{3(x+h)+5-(3x+5)}{h}",
+     "narration_ar": "دالة خطية. الـ definition هتأكد لك إن الميل ثابت، وده اللي بيخلي الـ derivative رقم.",
+     "start_sec": 0.0,
+     "duration_sec": 7.88,
+     "line": "function linear. الـ definition هتأكد لك إن الـ slope ثابت، وده اللي بيخلي الـ derivative رقم."
+    },
+    {
+     "katex": "=\\dfrac{3h}{h}",
+     "narration_ar": "نفك: 3x + 3h + 5 ناقص 3x ناقص 5، يفضل 3h.",
+     "start_sec": 7.88,
+     "duration_sec": 9.84,
+     "line": "نفك: three x plus three h plus five ناقص three x minus five، يفضل three h."
+    },
+    {
+     "katex": "f'(x)=3",
+     "narration_ar": "الـ h بتتشال، يفضل 3، والـ limit مش محتاجة أي شغل. يعني (c).",
+     "start_sec": 17.72,
+     "duration_sec": 6.52,
+     "line": "الـ h بتتشال، يفضل three، والـ limit مش محتاجة أي شغل. يعني (c)."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "audio": "audio/problem-03.mp3",
+   "duration_sec": 21.0,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f'(x)=\\lim_{h\\to 0}\\dfrac{\\sqrt{x+h}-\\sqrt{x}}{h}",
+     "narration_ar": "root في الـ definition معناها إننا هنضرب في الـ conjugate. ده نفس الـ pattern اللي في chapter 3 بالظبط.",
+     "start_sec": 0.0,
+     "duration_sec": 7.08,
+     "line": "root في الـ definition معناها إننا هنضرب في الـ conjugate. ده نفس الـ pattern اللي في Chapter Three بالظبط."
+    },
+    {
+     "katex": "\\dfrac{(x+h)-x}{h\\left(\\sqrt{x+h}+\\sqrt{x}\\right)}=\\dfrac{h}{h\\left(\\sqrt{x+h}+\\sqrt{x}\\right)}",
+     "narration_ar": "نضرب فوق وتحت في (root of x + h زائد root of x).",
+     "start_sec": 7.08,
+     "duration_sec": 4.4,
+     "line": "نضرب فوق وتحت في (root of x plus h plus root of x)."
+    },
+    {
+     "katex": "f'(x)=\\dfrac{1}{2\\sqrt{x}}",
+     "narration_ar": "الـ h تتشال: يفضل 1 على (root زائد root)، وعند h = 0 يبقى 1 على 2 root of x، (d).",
+     "start_sec": 11.48,
+     "duration_sec": 9.52,
+     "line": "الـ h تتشال: يفضل one على (root plus root)، وعند h equals zero يبقى one على two root of x، (d)."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "audio": "audio/problem-04.mp3",
+   "duration_sec": 28.48,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f'(x)=\\lim_{h\\to 0}\\dfrac{\\dfrac{1}{x+h}-\\dfrac{1}{x}}{h}",
+     "narration_ar": "كسر في الـ definition. الـ route: نوحّد المقامات جوه الـ numerator، وبعدين نقسم على h.",
+     "start_sec": 0.0,
+     "duration_sec": 7.36,
+     "line": "fraction في الـ definition. الـ route: نوحّد الـ denominators جوه الـ numerator، وبعدين نقسم على h."
+    },
+    {
+     "katex": "\\dfrac{-h}{x(x+h)}",
+     "narration_ar": "توحيد: (x ناقص (x + h)) على (x(x + h)) = minus h على (x(x + h)).",
+     "start_sec": 7.36,
+     "duration_sec": 11.36,
+     "line": "توحيد: (x minus (x plus h)) على (x(x plus h)) equals minus h على (x(x plus h))."
+    },
+    {
+     "katex": "f'(x)=-\\dfrac{1}{x^{2}}",
+     "narration_ar": "نقسم على h: يفضل minus 1 على (x(x + h))، وعند h = 0 يبقى minus 1 على x تربيع، (a).",
+     "start_sec": 18.72,
+     "duration_sec": 9.76,
+     "line": "نقسم على h: يفضل minus one على (x(x plus h))، وعند h equals zero يبقى minus one على x squared، (a)."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "audio": "audio/problem-05.mp3",
+   "duration_sec": 14.12,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f'(x)=2x",
+     "narration_ar": "السؤال على نقطة مش على دالة. الـ route: نجيب f'(x) الأول، وبعدين نعوّض.",
+     "start_sec": 0.0,
+     "duration_sec": 6.6,
+     "line": "السؤال على point مش على function. الـ route: نجيب f dash of x الأول، وبعدين نعوّض."
+    },
+    {
+     "katex": "f'(2)=4",
+     "narration_ar": "نعوّض بـ 2: 4.",
+     "start_sec": 6.6,
+     "duration_sec": 2.56,
+     "line": "نعوّض بـ two: four."
+    },
+    {
+     "katex": "f'(2)=4",
+     "narration_ar": "يبقى (d). اللي يختار 2 يبقى عوّض في الدالة نفسها، مش في الـ derivative.",
+     "start_sec": 9.16,
+     "duration_sec": 4.96,
+     "line": "يبقى (d). اللي يختار two يبقى عوّض في الـ function نفسها، مش في الـ derivative."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "audio": "audio/problem-06.mp3",
+   "duration_sec": 12.0,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "\\dfrac{d}{dx}x^{n}=nx^{n-1}",
+     "narration_ar": "power rule: ننزّل الأس قدام، وننقصه واحد. مفيش أي حاجة تانية.",
+     "start_sec": 0.0,
+     "duration_sec": 6.6,
+     "line": "power rule: ننزّل الـ exponent قدام، وننقصه one. مفيش أي حاجة تانية."
+    },
+    {
+     "katex": "f'(x)=5x^{4}",
+     "narration_ar": "الأس 5 ينزل قدام، ويبقى 4 فوق.",
+     "start_sec": 6.6,
+     "duration_sec": 4.36,
+     "line": "الـ exponent five ينزل قدام، ويبقى four فوق."
+    },
+    {
+     "katex": "=5x^{4}",
+     "narration_ar": "يبقى (b).",
+     "start_sec": 10.96,
+     "duration_sec": 1.04,
+     "line": "يبقى (b)."
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "audio": "audio/problem-07.mp3",
+   "duration_sec": 27.16,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=4x^{3}-2x+7",
+     "narration_ar": "مجموع حدود، فالأسهل نشتق كل حد لوحده. الثابت 7 مالوش دعوة.",
+     "start_sec": 0.0,
+     "duration_sec": 6.36,
+     "line": "sum of terms، فالأسهل نشتق كل term لوحده. الـ constant seven مالوش دعوة."
+    },
+    {
+     "katex": "12x^{2}",
+     "narration_ar": "4x تكعيب: 4 في 3 = 12، والأس ينقص واحد → 12x تربيع.",
+     "start_sec": 6.36,
+     "duration_sec": 9.2,
+     "line": "four x cubed: four في three equals twelve، والـ exponent ينقص one، يبقى twelve x squared."
+    },
+    {
+     "katex": "-2,\\quad 0",
+     "narration_ar": "minus 2x: يبقى minus 2. والثابت 7 مشتقته صفر.",
+     "start_sec": 15.56,
+     "duration_sec": 6.32,
+     "line": "minus two x: يبقى minus two. والـ constant seven derivative بتاعتها zero."
+    },
+    {
+     "katex": "f'(x)=12x^{2}-2",
+     "narration_ar": "نجمع: 12x تربيع ناقص 2، (a).",
+     "start_sec": 21.88,
+     "duration_sec": 5.28,
+     "line": "نجمع: twelve x squared minus two، (a)."
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "audio": "audio/problem-08.mp3",
+   "duration_sec": 27.52,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "5\\sqrt{x}=5x^{\\frac{1}{2}}",
+     "narration_ar": "فيه root. أول حاجة نعملها: نحول الـ root لأس كسري، لأن الـ power rule مش بتشتغل على علامة الجذر.",
+     "start_sec": 0.0,
+     "duration_sec": 8.12,
+     "line": "فيه root. أول حاجة نعملها: نحول الـ root لـ exponent fraction، لأن الـ power rule مش بتشتغل على علامة الـ root."
+    },
+    {
+     "katex": "12x^{3}",
+     "narration_ar": "3x أس 4: 12x تكعيب.",
+     "start_sec": 8.12,
+     "duration_sec": 3.84,
+     "line": "three x to the four: twelve x cubed."
+    },
+    {
+     "katex": "\\dfrac{5}{2}x^{-\\frac{1}{2}}=\\dfrac{5}{2\\sqrt{x}}",
+     "narration_ar": "5x أس نص: 5 في نص = 5/2، والأس يبقى minus نص، يعني 1 على 2 root of x.",
+     "start_sec": 11.96,
+     "duration_sec": 10.56,
+     "line": "five x to the half: five في half equals five halves، والـ exponent يبقى minus half، يعني one على two root of x."
+    },
+    {
+     "katex": "f'(x)=12x^{3}-\\dfrac{5}{2\\sqrt{x}}",
+     "narration_ar": "نجمع: 12x تكعيب ناقص 5 على 2 root of x، (b).",
+     "start_sec": 22.52,
+     "duration_sec": 5.0,
+     "line": "نجمع: twelve x cubed minus five على two root of x، (b)."
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "audio": "audio/problem-09.mp3",
+   "duration_sec": 25.44,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=(2x+1)(x-3)",
+     "narration_ar": "حاصل ضرب قوسين. فيه طريقين: product rule، أو نفك الأول. هنا الفك أسرع بكتير.",
+     "start_sec": 0.0,
+     "duration_sec": 7.64,
+     "line": "product قوسين. فيه طريقين: product rule، أو نفك الأول. هنا الـ expansion أسرع بكتير."
+    },
+    {
+     "katex": "=2x^{2}-5x-3",
+     "narration_ar": "نفك: 2x تربيع ناقص 6x زائد x ناقص 3 = 2x تربيع ناقص 5x ناقص 3.",
+     "start_sec": 7.64,
+     "duration_sec": 12.88,
+     "line": "نفك: two x squared minus six x plus x minus three equals two x squared minus five x minus three."
+    },
+    {
+     "katex": "f'(x)=4x-5",
+     "narration_ar": "نشتق: 4x ناقص 5، (a).",
+     "start_sec": 20.52,
+     "duration_sec": 4.92,
+     "line": "نشتق: four x minus five، (a)."
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "audio": "audio/problem-10.mp3",
+   "duration_sec": 21.64,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=\\dfrac{x^{2}+1}{x}",
+     "narration_ar": "كسر، بس بسطه فيه x. قبل ما تفكر في quotient rule، شوف: ينفع نقسم؟",
+     "start_sec": 0.0,
+     "duration_sec": 7.12,
+     "line": "fraction، بس بسطه فيه x. قبل ما تفكر في quotient rule، شوف: ينفع نقسم؟"
+    },
+    {
+     "katex": "f(x)=x+x^{-1}",
+     "narration_ar": "ينفع: x زائد 1 على x، يعني x + x أس minus 1.",
+     "start_sec": 7.12,
+     "duration_sec": 5.64,
+     "line": "ينفع: x plus one على x، يعني x plus x to the minus one."
+    },
+    {
+     "katex": "f'(x)=1-\\dfrac{1}{x^{2}}",
+     "narration_ar": "نشتق: 1 ناقص x أس minus 2، يعني 1 ناقص 1 على x تربيع، (c).",
+     "start_sec": 12.76,
+     "duration_sec": 8.88,
+     "line": "نشتق: one minus x to the minus two، يعني one minus one على x squared، (c)."
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "audio": "audio/problem-11.mp3",
+   "duration_sec": 16.4,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=x^{\\frac{1}{3}}",
+     "narration_ar": "cube root. لازم يتحول لأس كسري الأول: x أس تلت.",
+     "start_sec": 0.0,
+     "duration_sec": 6.2,
+     "line": "cube root. لازم يتحول لـ exponent fraction الأول: x to the one third."
+    },
+    {
+     "katex": "f'(x)=\\dfrac{1}{3}x^{-\\frac{2}{3}}",
+     "narration_ar": "الـ power rule: الأس ينزل قدام، ويبقى تلت ناقص واحد = minus تلتين.",
+     "start_sec": 6.2,
+     "duration_sec": 8.76,
+     "line": "الـ power rule: الـ exponent ينزل قدام، ويبقى one third minus one equals minus two thirds."
+    },
+    {
+     "katex": "=\\dfrac{1}{3}x^{-\\frac{2}{3}}",
+     "narration_ar": "يبقى (d).",
+     "start_sec": 14.96,
+     "duration_sec": 1.44,
+     "line": "يبقى (d)."
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "audio": "audio/problem-12.mp3",
+   "duration_sec": 30.28,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=x^{2}\\sin x",
+     "narration_ar": "دالتين مختلفتين مضروبين: تربيعي في trigonometric. ده مش ينفع تفكه، فالـ route هو product rule.",
+     "start_sec": 0.0,
+     "duration_sec": 7.68,
+     "line": "two functions مختلفين مضروبين: polynomial في trigonometric. ده مش ينفع تفكه، فالـ route هو product rule."
+    },
+    {
+     "katex": "(uv)'=u'v+uv'",
+     "narration_ar": "القاعدة: الأول مشتق × التاني زي ما هو، زائد الأول زي ما هو × التاني مشتق.",
+     "start_sec": 7.68,
+     "duration_sec": 7.68,
+     "line": "الـ rule: first derivative في second زي ما هو، زائد first زي ما هو في second derivative."
+    },
+    {
+     "katex": "f'(x)=2x\\sin x+x^{2}\\cos x",
+     "narration_ar": "الأول x تربيع مشتقته 2x، والتاني sin x مشتقته cos x.",
+     "start_sec": 15.36,
+     "duration_sec": 8.72,
+     "line": "الـ first x squared derivative بتاعتها two x، والـ second sin x derivative بتاعتها cos x."
+    },
+    {
+     "katex": "=2x\\sin x+x^{2}\\cos x",
+     "narration_ar": "يبقى (b). اللي يختار (a) يبقى ضرب المشتقتين وخلاص، وده مش product rule.",
+     "start_sec": 24.08,
+     "duration_sec": 6.2,
+     "line": "يبقى (b). اللي يختار (a) يبقى ضرب الـ two derivatives وخلاص، وده مش product rule."
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "audio": "audio/problem-13.mp3",
+   "duration_sec": 19.08,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=x\\tanh x",
+     "narration_ar": "نفس شكل اللي قبله: x مضروبة في دالة hyperbolic. product rule.",
+     "start_sec": 0.0,
+     "duration_sec": 5.4,
+     "line": "نفس شكل اللي قبله: x مضروبة في function hyperbolic. product rule."
+    },
+    {
+     "katex": "u'=1,\\quad v'=\\operatorname{sech}^{2}x",
+     "narration_ar": "مشتقة x هي 1، ومشتقة tanh x هي sech تربيع x.",
+     "start_sec": 5.4,
+     "duration_sec": 6.52,
+     "line": "derivative x هي one، وderivative tanh x هي sech squared x."
+    },
+    {
+     "katex": "f'(x)=\\tanh x+x\\,\\operatorname{sech}^{2}x",
+     "narration_ar": "نطبق: 1 في tanh x زائد x في sech تربيع x.",
+     "start_sec": 11.92,
+     "duration_sec": 5.68,
+     "line": "نطبق: one في tanh x زائد x في sech squared x."
+    },
+    {
+     "katex": "=\\tanh x+x\\,\\operatorname{sech}^{2}x",
+     "narration_ar": "يبقى (a).",
+     "start_sec": 17.6,
+     "duration_sec": 1.48,
+     "line": "يبقى (a)."
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "audio": "audio/problem-14.mp3",
+   "duration_sec": 31.72,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=(x+1)\\left(x^{2}+2\\right)",
+     "narration_ar": "قوسين مضروبين. فيه اختيار: نفك أو product rule. هنا الاتنين شغالين، ونشوف الأنسب.",
+     "start_sec": 0.0,
+     "duration_sec": 7.8,
+     "line": "two brackets مضروبين. فيه اختيار: نفك أو product rule. هنا الاتنين شغالين، ونشوف الأنسب."
+    },
+    {
+     "katex": "1\\cdot\\left(x^{2}+2\\right)",
+     "narration_ar": "product rule: مشتقة (x + 1) هي 1، فنضربها في (x تربيع + 2).",
+     "start_sec": 7.8,
+     "duration_sec": 7.68,
+     "line": "product rule: derivative (x plus one) هي one، فنضربها في (x squared plus two)."
+    },
+    {
+     "katex": "+(x+1)(2x)",
+     "narration_ar": "زائد (x + 1) في مشتقة (x تربيع + 2) وهي 2x.",
+     "start_sec": 15.48,
+     "duration_sec": 6.12,
+     "line": "زائد (x plus one) في derivative (x squared plus two) وهي two x."
+    },
+    {
+     "katex": "=3x^{2}+2x+2",
+     "narration_ar": "نجمع: x تربيع + 2 + 2x تربيع + 2x = 3x تربيع + 2x + 2، (b).",
+     "start_sec": 21.6,
+     "duration_sec": 10.12,
+     "line": "نجمع: x squared plus two plus two x squared plus two x equals three x squared plus two x plus two، (b)."
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "audio": "audio/problem-15.mp3",
+   "duration_sec": 20.52,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=xe^{x}",
+     "narration_ar": "x مضروبة في e أس x. product rule، ومشتقة e أس x هي نفسها، وده اللي بيسهّل الحساب.",
+     "start_sec": 0.0,
+     "duration_sec": 8.12,
+     "line": "x مضروبة في e to the x. product rule، وderivative e to the x هي نفسها، وده اللي بيسهّل الحساب."
+    },
+    {
+     "katex": "u'=1,\\quad v'=e^{x}",
+     "narration_ar": "مشتقة x = 1، ومشتقة e أس x = e أس x.",
+     "start_sec": 8.12,
+     "duration_sec": 5.4,
+     "line": "derivative x equals one، وderivative e to the x equals e to the x."
+    },
+    {
+     "katex": "f'(x)=e^{x}+xe^{x}=e^{x}(1+x)",
+     "narration_ar": "نطبق: e أس x زائد x e أس x، وناخد e أس x عامل مشترك.",
+     "start_sec": 13.52,
+     "duration_sec": 7.0,
+     "line": "نطبق: e to the x زائد x e to the x، وناخد e to the x common factor."
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "audio": "audio/problem-16.mp3",
+   "duration_sec": 26.36,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=(2x-1)\\left(x^{2}+3\\right)",
+     "narration_ar": "product rule تاني، بس خد بالك: مشتقة القوس الأول 2، مش 1.",
+     "start_sec": 0.0,
+     "duration_sec": 6.24,
+     "line": "product rule تاني، بس خد بالك: derivative الـ bracket الأول two، مش one."
+    },
+    {
+     "katex": "2\\left(x^{2}+3\\right)",
+     "narration_ar": "الأول: 2 في (x تربيع + 3) = 2x تربيع + 6.",
+     "start_sec": 6.24,
+     "duration_sec": 6.84,
+     "line": "الـ first: two في (x squared plus three) equals two x squared plus six."
+    },
+    {
+     "katex": "(2x-1)(2x)",
+     "narration_ar": "التاني: (2x − 1) في 2x = 4x تربيع ناقص 2x.",
+     "start_sec": 13.08,
+     "duration_sec": 8.08,
+     "line": "الـ second: (two x minus one) في two x equals four x squared minus two x."
+    },
+    {
+     "katex": "=6x^{2}-2x+6",
+     "narration_ar": "نجمع: 6x تربيع ناقص 2x زائد 6، (a).",
+     "start_sec": 21.16,
+     "duration_sec": 5.2,
+     "line": "نجمع: six x squared minus two x plus six، (a)."
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "audio": "audio/problem-17.mp3",
+   "duration_sec": 22.36,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=x^{2}\\ln x",
+     "narration_ar": "x تربيع مضروبة في ln x. product rule، ومشتقة ln x هي 1 على x.",
+     "start_sec": 0.0,
+     "duration_sec": 6.96,
+     "line": "x squared مضروبة في ln x. product rule، وderivative ln x هي one على x."
+    },
+    {
+     "katex": "2x\\ln x",
+     "narration_ar": "الأول: 2x في ln x.",
+     "start_sec": 6.96,
+     "duration_sec": 3.08,
+     "line": "الـ first: two x في ln x."
+    },
+    {
+     "katex": "x^{2}\\cdot\\dfrac{1}{x}=x",
+     "narration_ar": "التاني: x تربيع في 1 على x = x. الـ x تربيع بتتشال مع x.",
+     "start_sec": 10.04,
+     "duration_sec": 7.24,
+     "line": "الـ second: x squared في one على x equals x. الـ x squared بتتشال مع x."
+    },
+    {
+     "katex": "=2x\\ln x+x",
+     "narration_ar": "نجمع: 2x ln x زائد x، (b).",
+     "start_sec": 17.28,
+     "duration_sec": 5.08,
+     "line": "نجمع: two x ln x زائد x، (b)."
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "audio": "audio/problem-18.mp3",
+   "duration_sec": 27.96,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=\\dfrac{x+1}{x-1}",
+     "narration_ar": "كسر فيه x فوق وتحت، ومش ينفع نقسم. الـ route: quotient rule.",
+     "start_sec": 0.0,
+     "duration_sec": 6.92,
+     "line": "fraction فيه x فوق وتحت، ومش ينفع نقسم. الـ route: quotient rule."
+    },
+    {
+     "katex": "\\left(\\dfrac{u}{v}\\right)'=\\dfrac{u'v-uv'}{v^{2}}",
+     "narration_ar": "القاعدة: (مشتقة اللي فوق × اللي تحت) ناقص (مشتقة اللي تحت × اللي فوق)، على مربع اللي تحت.",
+     "start_sec": 6.92,
+     "duration_sec": 7.6,
+     "line": "الـ rule: (derivative اللي فوق في اللي تحت) ناقص (derivative اللي تحت في اللي فوق)، على square اللي تحت."
+    },
+    {
+     "katex": "\\dfrac{(x-1)-(x+1)}{(x-1)^{2}}=\\dfrac{-2}{(x-1)^{2}}",
+     "narration_ar": "نطبق: 1 في (x − 1) ناقص 1 في (x + 1) = x − 1 − x − 1 = minus 2.",
+     "start_sec": 14.52,
+     "duration_sec": 12.2,
+     "line": "نطبق: one في (x minus one) ناقص one في (x plus one) equals x minus one minus x minus one equals minus two."
+    },
+    {
+     "katex": "=-\\dfrac{2}{(x-1)^{2}}",
+     "narration_ar": "يبقى (a).",
+     "start_sec": 26.72,
+     "duration_sec": 1.24,
+     "line": "يبقى (a)."
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "audio": "audio/problem-19.mp3",
+   "duration_sec": 27.32,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=\\dfrac{x}{x^{2}+1}",
+     "narration_ar": "quotient rule. الـ denominator تربيعي، فمربعه هيبقى أس 4 في الآخر، وده طبيعي.",
+     "start_sec": 0.0,
+     "duration_sec": 7.4,
+     "line": "quotient rule. الـ denominator polynomial، فمربعه هيبقى to the four في الآخر، وده طبيعي."
+    },
+    {
+     "katex": "1\\cdot\\left(x^{2}+1\\right)",
+     "narration_ar": "فوق: 1 في (x تربيع + 1) = x تربيع + 1.",
+     "start_sec": 7.4,
+     "duration_sec": 5.96,
+     "line": "فوق: one في (x squared plus one) equals x squared plus one."
+    },
+    {
+     "katex": "-x(2x)=-2x^{2}",
+     "narration_ar": "ناقص: x في مشتقة (x تربيع + 1) وهي 2x، يعني 2x تربيع.",
+     "start_sec": 13.36,
+     "duration_sec": 7.72,
+     "line": "ناقص: x في derivative (x squared plus one) وهي two x، يعني two x squared."
+    },
+    {
+     "katex": "=\\dfrac{1-x^{2}}{\\left(x^{2}+1\\right)^{2}}",
+     "narration_ar": "البسط: 1 ناقص x تربيع، على مربع المقام، (b).",
+     "start_sec": 21.08,
+     "duration_sec": 6.24,
+     "line": "الـ numerator: one minus x squared، على square الـ denominator، (b)."
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "audio": "audio/problem-20.mp3",
+   "duration_sec": 20.28,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=\\dfrac{\\sin x}{x}",
+     "narration_ar": "sin فوق وx تحت. quotient rule، ومشتقة sin هي cos.",
+     "start_sec": 0.0,
+     "duration_sec": 6.68,
+     "line": "sin فوق و x تحت. quotient rule، وderivative sin هي cos."
+    },
+    {
+     "katex": "x\\cos x",
+     "narration_ar": "فوق: cos x في x.",
+     "start_sec": 6.68,
+     "duration_sec": 2.72,
+     "line": "فوق: cos x في x."
+    },
+    {
+     "katex": "-\\sin x",
+     "narration_ar": "ناقص: sin x في 1.",
+     "start_sec": 9.4,
+     "duration_sec": 2.24,
+     "line": "ناقص: sin x في one."
+    },
+    {
+     "katex": "=\\dfrac{x\\cos x-\\sin x}{x^{2}}",
+     "narration_ar": "على مربع المقام: (x cos x − sin x) على x تربيع، (d).",
+     "start_sec": 11.64,
+     "duration_sec": 8.64,
+     "line": "على square الـ denominator: (x cos x minus sin x) على x squared، (d)."
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "audio": "audio/problem-21.mp3",
+   "duration_sec": 23.72,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=\\dfrac{2x}{x+3}",
+     "narration_ar": "quotient rule، بس فيه shortcut: لو البسط والمقام من نفس الدرجة، البسط بيطلع رقم ثابت.",
+     "start_sec": 0.0,
+     "duration_sec": 8.32,
+     "line": "quotient rule، بس فيه shortcut: لو الـ numerator والـ denominator من نفس الـ degree، الـ numerator بيطلع رقم ثابت."
+    },
+    {
+     "katex": "\\dfrac{2(x+3)-2x}{(x+3)^{2}}=\\dfrac{6}{(x+3)^{2}}",
+     "narration_ar": "نطبق: 2 في (x + 3) ناقص 2x في 1 = 2x + 6 − 2x = 6.",
+     "start_sec": 8.32,
+     "duration_sec": 11.2,
+     "line": "نطبق: two في (x plus three) ناقص two x في one equals two x plus six minus two x equals six."
+    },
+    {
+     "katex": "=\\dfrac{6}{(x+3)^{2}}",
+     "narration_ar": "يبقى 6 على (x + 3) تربيع، (c).",
+     "start_sec": 19.52,
+     "duration_sec": 4.2,
+     "line": "يبقى six على (x plus three) squared، (c)."
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "audio": "audio/problem-22.mp3",
+   "duration_sec": 23.44,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=\\dfrac{e^{x}}{x}",
+     "narration_ar": "e أس x فوق وx تحت. quotient rule، ومشتقة e أس x هي e أس x نفسها.",
+     "start_sec": 0.0,
+     "duration_sec": 8.04,
+     "line": "e to the x فوق و x تحت. quotient rule، وderivative e to the x هي e to the x نفسها."
+    },
+    {
+     "katex": "xe^{x}",
+     "narration_ar": "فوق: e أس x في x.",
+     "start_sec": 8.04,
+     "duration_sec": 3.04,
+     "line": "فوق: e to the x في x."
+    },
+    {
+     "katex": "-e^{x}",
+     "narration_ar": "ناقص: e أس x في 1.",
+     "start_sec": 11.08,
+     "duration_sec": 2.64,
+     "line": "ناقص: e to the x في one."
+    },
+    {
+     "katex": "=\\dfrac{e^{x}(x-1)}{x^{2}}",
+     "narration_ar": "على x تربيع، وناخد e أس x عامل مشترك: e أس x في (x − 1) على x تربيع، (b).",
+     "start_sec": 13.72,
+     "duration_sec": 9.72,
+     "line": "على x squared، وناخد e to the x common factor: e to the x في (x minus one) على x squared، (b)."
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "audio": "audio/problem-23.mp3",
+   "duration_sec": 28.64,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=\\sin(3x)",
+     "narration_ar": "دالة جوه دالة: sin هي البرانية، و3x هي الجوانية. أول ما تشوف كده، الـ route هو chain rule.",
+     "start_sec": 0.0,
+     "duration_sec": 9.92,
+     "line": "function جوه function: sin هي البرانية، و three x هي الجوانية. أول ما تشوف كده، الـ route هو chain rule."
+    },
+    {
+     "katex": "\\cos(3x)",
+     "narration_ar": "نشتق البرانية الأول: مشتقة sin هي cos، فنسيب اللي جوه زي ما هو.",
+     "start_sec": 9.92,
+     "duration_sec": 6.8,
+     "line": "نشتق البرانية الأول: derivative sin هي cos، فنسيب اللي جوه زي ما هو."
+    },
+    {
+     "katex": "\\times 3",
+     "narration_ar": "ونضرب في مشتقة الجوانية: مشتقة 3x هي 3.",
+     "start_sec": 16.72,
+     "duration_sec": 5.16,
+     "line": "ونضرب في derivative الجوانية: derivative three x هي three."
+    },
+    {
+     "katex": "f'(x)=3\\cos 3x",
+     "narration_ar": "يبقى 3 cos 3x، (c). اللي يختار cos 3x يبقى نسي الجزء الجواني.",
+     "start_sec": 21.88,
+     "duration_sec": 6.76,
+     "line": "يبقى three cos three x، (c). اللي يختار cos three x يبقى نسي الجزء الجواني."
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "audio": "audio/problem-24.mp3",
+   "duration_sec": 19.08,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=\\cos\\left(x^{2}\\right)",
+     "narration_ar": "cos برانية، وx تربيع جوانية. chain rule، وخد بالك من إشارة الـ cos.",
+     "start_sec": 0.0,
+     "duration_sec": 6.6,
+     "line": "cos برانية، و x squared جوانية. chain rule، وخد بالك من إشارة الـ cos."
+    },
+    {
+     "katex": "-\\sin\\left(x^{2}\\right)",
+     "narration_ar": "مشتقة cos هي minus sin، فنسيب اللي جوه.",
+     "start_sec": 6.6,
+     "duration_sec": 4.56,
+     "line": "derivative cos هي minus sin، فنسيب اللي جوه."
+    },
+    {
+     "katex": "\\times 2x",
+     "narration_ar": "نضرب في مشتقة الجوانية: 2x.",
+     "start_sec": 11.16,
+     "duration_sec": 3.28,
+     "line": "نضرب في derivative الجوانية: two x."
+    },
+    {
+     "katex": "f'(x)=-2x\\sin\\left(x^{2}\\right)",
+     "narration_ar": "يبقى minus 2x sin(x تربيع)، (b).",
+     "start_sec": 14.44,
+     "duration_sec": 4.64,
+     "line": "يبقى minus two x sin(x squared)، (b)."
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "audio": "audio/problem-25.mp3",
+   "duration_sec": 25.12,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=\\left(\\sin x\\right)^{2}",
+     "narration_ar": "خد بالك من الكتابة: sin تربيع x معناها (sin x) الكل تربيع، يعني البرانية تربيع والجوانية sin x.",
+     "start_sec": 0.0,
+     "duration_sec": 9.36,
+     "line": "خد بالك من الكتابة: sin squared x معناها (sin x) الكل squared، يعني البرانية squared والجوانية sin x."
+    },
+    {
+     "katex": "2\\sin x",
+     "narration_ar": "نشتق البرانية: 2 في (sin x) أس 1.",
+     "start_sec": 9.36,
+     "duration_sec": 4.88,
+     "line": "نشتق البرانية: two في (sin x) to the one."
+    },
+    {
+     "katex": "\\times \\cos x",
+     "narration_ar": "نضرب في مشتقة الجوانية: cos x.",
+     "start_sec": 14.24,
+     "duration_sec": 3.6,
+     "line": "نضرب في derivative الجوانية: cos x."
+    },
+    {
+     "katex": "f'(x)=2\\sin x\\cos x=\\sin 2x",
+     "narration_ar": "يبقى 2 sin x cos x، وده يساوي sin 2x بالـ identity، (d).",
+     "start_sec": 17.84,
+     "duration_sec": 7.28,
+     "line": "يبقى two sin x cos x، وده equals sin two x بالـ identity، (d)."
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "audio": "audio/problem-26.mp3",
+   "duration_sec": 18.24,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=\\sinh(5x)",
+     "narration_ar": "hyperbolic، ونفس فكرة الـ chain rule بالحرف: sinh برانية و5x جوانية.",
+     "start_sec": 0.0,
+     "duration_sec": 7.0,
+     "line": "hyperbolic، ونفس فكرة الـ chain rule بالحرف: sinh برانية و five x جوانية."
+    },
+    {
+     "katex": "\\cosh(5x)",
+     "narration_ar": "مشتقة sinh هي cosh، نسيب اللي جوه.",
+     "start_sec": 7.0,
+     "duration_sec": 3.92,
+     "line": "derivative sinh هي cosh، نسيب اللي جوه."
+    },
+    {
+     "katex": "\\times 5",
+     "narration_ar": "نضرب في مشتقة 5x وهي 5.",
+     "start_sec": 10.92,
+     "duration_sec": 3.88,
+     "line": "نضرب في derivative five x وهي five."
+    },
+    {
+     "katex": "f'(x)=5\\cosh(5x)",
+     "narration_ar": "يبقى 5 cosh 5x، (c).",
+     "start_sec": 14.8,
+     "duration_sec": 3.44,
+     "line": "يبقى five cosh five x، (c)."
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "audio": "audio/problem-27.mp3",
+   "duration_sec": 17.92,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=\\cosh\\left(x^{3}\\right)",
+     "narration_ar": "cosh برانية، وx تكعيب جوانية. chain rule.",
+     "start_sec": 0.0,
+     "duration_sec": 4.12,
+     "line": "cosh برانية، و x cubed جوانية. chain rule."
+    },
+    {
+     "katex": "\\sinh\\left(x^{3}\\right)",
+     "narration_ar": "مشتقة cosh هي sinh، موجب مش سالب.",
+     "start_sec": 4.12,
+     "duration_sec": 4.56,
+     "line": "derivative cosh هي sinh، positive مش negative."
+    },
+    {
+     "katex": "\\times 3x^{2}",
+     "narration_ar": "نضرب في مشتقة x تكعيب: 3x تربيع.",
+     "start_sec": 8.68,
+     "duration_sec": 4.32,
+     "line": "نضرب في derivative x cubed: three x squared."
+    },
+    {
+     "katex": "f'(x)=3x^{2}\\sinh\\left(x^{3}\\right)",
+     "narration_ar": "يبقى 3x تربيع sinh(x تكعيب)، (b).",
+     "start_sec": 13.0,
+     "duration_sec": 4.92,
+     "line": "يبقى three x squared sinh(x cubed)، (b)."
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "audio": "audio/problem-28.mp3",
+   "duration_sec": 22.68,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=\\ln(\\cosh x)",
+     "narration_ar": "ln برانية، وcosh x جوانية. الـ chain rule بيدي قسمة، لأن مشتقة ln هي 1 على اللي جوه.",
+     "start_sec": 0.0,
+     "duration_sec": 9.88,
+     "line": "ln برانية، و cosh x جوانية. الـ chain rule بيدي division، لأن derivative ln هي one على اللي جوه."
+    },
+    {
+     "katex": "\\dfrac{1}{\\cosh x}",
+     "narration_ar": "البرانية: 1 على cosh x.",
+     "start_sec": 9.88,
+     "duration_sec": 3.12,
+     "line": "البرانية: one على cosh x."
+    },
+    {
+     "katex": "\\times \\sinh x",
+     "narration_ar": "نضرب في مشتقة cosh x وهي sinh x.",
+     "start_sec": 13.0,
+     "duration_sec": 4.4,
+     "line": "نضرب في derivative cosh x وهي sinh x."
+    },
+    {
+     "katex": "f'(x)=\\tanh x",
+     "narration_ar": "يبقى sinh على cosh، وده tanh x بالـ definition، (d).",
+     "start_sec": 17.4,
+     "duration_sec": 5.28,
+     "line": "يبقى sinh على cosh، وده tanh x بالـ definition، (d)."
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "audio": "audio/problem-29.mp3",
+   "duration_sec": 21.2,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=(2x+3)^{5}",
+     "narration_ar": "قوس مرفوع لأس، وجواه دالة. ده chain rule مش power rule عادي.",
+     "start_sec": 0.0,
+     "duration_sec": 6.8,
+     "line": "bracket مرفوع لـ exponent، وجواه function. ده chain rule مش power rule عادي."
+    },
+    {
+     "katex": "5(2x+3)^{4}",
+     "narration_ar": "نشتق البرانية: 5 في (2x + 3) أس 4.",
+     "start_sec": 6.8,
+     "duration_sec": 5.36,
+     "line": "نشتق البرانية: five في (two x plus three) to the four."
+    },
+    {
+     "katex": "\\times 2",
+     "narration_ar": "نضرب في مشتقة اللي جوه وهي 2.",
+     "start_sec": 12.16,
+     "duration_sec": 3.12,
+     "line": "نضرب في derivative اللي جوه وهي two."
+    },
+    {
+     "katex": "f'(x)=10(2x+3)^{4}",
+     "narration_ar": "يبقى 10(2x+3) أس 4، (d).",
+     "start_sec": 15.28,
+     "duration_sec": 5.92,
+     "line": "يبقى ten (two x plus three) to the four، (d)."
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "audio": "audio/problem-30.mp3",
+   "duration_sec": 22.72,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=\\left(x^{2}+1\\right)^{\\frac{1}{2}}",
+     "narration_ar": "root برانية، وx تربيع زائد 1 جوانية. نحول الـ root لأس نص الأول.",
+     "start_sec": 0.0,
+     "duration_sec": 6.16,
+     "line": "root برانية، و x squared plus one جوانية. نحول الـ root لـ exponent half الأول."
+    },
+    {
+     "katex": "\\dfrac{1}{2}\\left(x^{2}+1\\right)^{-\\frac{1}{2}}",
+     "narration_ar": "نشتق البرانية: نص في (x تربيع + 1) أس minus نص.",
+     "start_sec": 6.16,
+     "duration_sec": 5.68,
+     "line": "نشتق البرانية: half في (x squared plus one) to the minus half."
+    },
+    {
+     "katex": "\\times 2x=x",
+     "narration_ar": "نضرب في مشتقة الجوانية 2x، والـ 2 بتتشال مع النص.",
+     "start_sec": 11.84,
+     "duration_sec": 5.76,
+     "line": "نضرب في derivative الجوانية two x، والـ two بتتشال مع الـ half."
+    },
+    {
+     "katex": "f'(x)=\\dfrac{x}{\\sqrt{x^{2}+1}}",
+     "narration_ar": "يبقى x على root of (x تربيع + 1)، (b).",
+     "start_sec": 17.6,
+     "duration_sec": 5.12,
+     "line": "يبقى x على root of (x squared plus one)، (b)."
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "audio": "audio/problem-31.mp3",
+   "duration_sec": 9.8,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=\\sin x",
+     "narration_ar": "أساسيات الـ trigonometric derivatives. الـ pair الأول: sin وcos.",
+     "start_sec": 0.0,
+     "duration_sec": 5.32,
+     "line": "أساسيات الـ trigonometric derivatives. الـ pair الأول: sin و cos."
+    },
+    {
+     "katex": "f'(x)=\\cos x",
+     "narration_ar": "مشتقة sin هي cos، من غير أي إشارة سالبة.",
+     "start_sec": 5.32,
+     "duration_sec": 4.48,
+     "line": "derivative sin هي cos، من غير أي إشارة سالبة."
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "audio": "audio/problem-32.mp3",
+   "duration_sec": 8.64,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=\\cos x",
+     "narration_ar": "الـ pair التاني. cos مشتقته sin بس بإشارة سالبة.",
+     "start_sec": 0.0,
+     "duration_sec": 5.24,
+     "line": "الـ pair التاني. cos derivative بتاعتها sin بس بإشارة سالبة."
+    },
+    {
+     "katex": "f'(x)=-\\sin x",
+     "narration_ar": "مشتقة cos هي minus sin.",
+     "start_sec": 5.24,
+     "duration_sec": 3.4,
+     "line": "derivative cos هي minus sin."
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "audio": "audio/problem-33.mp3",
+   "duration_sec": 18.76,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=\\tan x",
+     "narration_ar": "tan مشتقته مش من الـ pairs المباشرة، دي محتاجة تحفظ أو تشتق من sin على cos.",
+     "start_sec": 0.0,
+     "duration_sec": 6.8,
+     "line": "tan derivative بتاعتها مش من الـ pairs المباشرة، دي محتاجة تحفظ أو تشتق من sin على cos."
+    },
+    {
+     "katex": "f'(x)=\\sec^{2}x",
+     "narration_ar": "القاعدة: مشتقة tan هي sec تربيع x.",
+     "start_sec": 6.8,
+     "duration_sec": 4.44,
+     "line": "الـ rule: derivative tan هي sec squared x."
+    },
+    {
+     "katex": "\\sec^{2}x",
+     "narration_ar": "ولو نسيتها: tan = sin/cos، والـ quotient rule بتوصل لنفس النتيجة، (d).",
+     "start_sec": 11.24,
+     "duration_sec": 7.52,
+     "line": "ولو نسيتها: tan equals sin over cos، والـ quotient rule بتوصل لنفس النتيجة، (d)."
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "audio": "audio/problem-34.mp3",
+   "duration_sec": 11.64,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=\\cot x",
+     "narration_ar": "cot هي الـ co بتاعة tan، فمشتقتها sec تربيع بس بإشارة سالبة وبـ csc.",
+     "start_sec": 0.0,
+     "duration_sec": 7.04,
+     "line": "cot هي الـ co بتاعة tan، فـ derivative بتاعتها sec squared بس بإشارة سالبة وبـ csc."
+    },
+    {
+     "katex": "f'(x)=-\\csc^{2}x",
+     "narration_ar": "مشتقة cot هي minus csc تربيع x.",
+     "start_sec": 7.04,
+     "duration_sec": 4.6,
+     "line": "derivative cot هي minus csc squared x."
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "audio": "audio/problem-35.mp3",
+   "duration_sec": 9.32,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=\\sec x",
+     "narration_ar": "sec مشتقته حاصل ضرب دالتين: sec وtan مع بعض.",
+     "start_sec": 0.0,
+     "duration_sec": 5.0,
+     "line": "sec derivative بتاعتها product of two functions: sec و tan مع بعض."
+    },
+    {
+     "katex": "f'(x)=\\sec x\\tan x",
+     "narration_ar": "القاعدة: sec x tan x، بالإشارة الموجبة.",
+     "start_sec": 5.0,
+     "duration_sec": 4.32,
+     "line": "الـ rule: sec x tan x، بالإشارة الموجبة."
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "audio": "audio/problem-36.mp3",
+   "duration_sec": 11.12,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=\\csc x",
+     "narration_ar": "csc هي الـ co بتاعة sec، فمشتقتها نفس الشكل بإشارة سالبة.",
+     "start_sec": 0.0,
+     "duration_sec": 6.2,
+     "line": "csc هي الـ co بتاعة sec، فـ derivative بتاعتها نفس الشكل بإشارة سالبة."
+    },
+    {
+     "katex": "f'(x)=-\\csc x\\cot x",
+     "narration_ar": "مشتقة csc هي minus csc x cot x.",
+     "start_sec": 6.2,
+     "duration_sec": 4.92,
+     "line": "derivative csc هي minus csc x cot x."
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "audio": "audio/problem-37.mp3",
+   "duration_sec": 9.08,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=\\sinh x",
+     "narration_ar": "الـ hyperbolic زي الـ trig، بس من غير الإشارات السالبة في الـ pair الأول.",
+     "start_sec": 0.0,
+     "duration_sec": 5.12,
+     "line": "الـ hyperbolic زي الـ trig، بس من غير الإشارات السالبة في الـ pair الأول."
+    },
+    {
+     "katex": "f'(x)=\\cosh x",
+     "narration_ar": "مشتقة sinh هي cosh، موجبة.",
+     "start_sec": 5.12,
+     "duration_sec": 3.96,
+     "line": "derivative sinh هي cosh، positive."
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "audio": "audio/problem-38.mp3",
+   "duration_sec": 8.76,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=\\cosh x",
+     "narration_ar": "الـ pair التاني. cosh مشتقته sinh، ومفيش minus خالص.",
+     "start_sec": 0.0,
+     "duration_sec": 5.96,
+     "line": "الـ pair التاني. cosh derivative بتاعتها sinh، ومفيش minus خالص."
+    },
+    {
+     "katex": "f'(x)=\\sinh x",
+     "narration_ar": "مشتقة cosh هي sinh.",
+     "start_sec": 5.96,
+     "duration_sec": 2.8,
+     "line": "derivative cosh هي sinh."
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "audio": "audio/problem-39.mp3",
+   "duration_sec": 11.04,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(x)=\\tanh x",
+     "narration_ar": "tanh مشتقته زي tan، بس بـ sech.",
+     "start_sec": 0.0,
+     "duration_sec": 5.36,
+     "line": "tanh derivative بتاعتها زي tan، بس بـ sech."
+    },
+    {
+     "katex": "f'(x)=\\operatorname{sech}^{2}x",
+     "narration_ar": "مشتقة tanh هي sech تربيع x، موجبة.",
+     "start_sec": 5.36,
+     "duration_sec": 5.68,
+     "line": "derivative tanh هي sech squared x، positive."
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "audio": "audio/problem-40.mp3",
+   "duration_sec": 10.72,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=\\coth x",
+     "narration_ar": "coth هي الـ co بتاعة tanh، فبتاخد minus وcsch.",
+     "start_sec": 0.0,
+     "duration_sec": 5.88,
+     "line": "coth هي الـ co بتاعة tanh، فبتاخد minus و csch."
+    },
+    {
+     "katex": "f'(x)=-\\operatorname{csch}^{2}x",
+     "narration_ar": "مشتقة coth هي minus csch تربيع x.",
+     "start_sec": 5.88,
+     "duration_sec": 4.84,
+     "line": "derivative coth هي minus csch squared x."
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "audio": "audio/problem-41.mp3",
+   "duration_sec": 11.36,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=\\operatorname{sech}x",
+     "narration_ar": "sech مشتقته حاصل ضرب، وبإشارة سالبة — عكس sec في الـ circular.",
+     "start_sec": 0.0,
+     "duration_sec": 6.16,
+     "line": "sech derivative بتاعتها product، وبإشارة سالبة، عكس sec في الـ circular."
+    },
+    {
+     "katex": "f'(x)=-\\operatorname{sech}x\\tanh x",
+     "narration_ar": "مشتقة sech هي minus sech x tanh x.",
+     "start_sec": 6.16,
+     "duration_sec": 5.2,
+     "line": "derivative sech هي minus sech x tanh x."
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "audio": "audio/problem-42.mp3",
+   "duration_sec": 10.48,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=\\operatorname{csch}x",
+     "narration_ar": "csch هي الـ co بتاعة sech، فبتاخد نفس الشكل بإشارة سالبة.",
+     "start_sec": 0.0,
+     "duration_sec": 5.48,
+     "line": "csch هي الـ co بتاعة sech، فبتاخد نفس الشكل بإشارة سالبة."
+    },
+    {
+     "katex": "f'(x)=-\\operatorname{csch}x\\coth x",
+     "narration_ar": "مشتقة csch هي minus csch x coth x.",
+     "start_sec": 5.48,
+     "duration_sec": 5.0,
+     "line": "derivative csch هي minus csch x coth x."
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "audio": "audio/problem-43.mp3",
+   "duration_sec": 16.56,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=e^{2x}",
+     "narration_ar": "e مرفوعة لدالة. الـ route: مشتقة e أس u هي e أس u نفسها، مضروبة في مشتقة u.",
+     "start_sec": 0.0,
+     "duration_sec": 8.44,
+     "line": "e مرفوعة لـ function. الـ route: derivative e to the u هي e to the u نفسها، مضروبة في derivative u."
+    },
+    {
+     "katex": "u'=2",
+     "narration_ar": "u = 2x، ومشتقتها 2.",
+     "start_sec": 8.44,
+     "duration_sec": 4.48,
+     "line": "u equals two x، وderivative بتاعتها two."
+    },
+    {
+     "katex": "f'(x)=2e^{2x}",
+     "narration_ar": "يبقى 2 e أس 2x، (a).",
+     "start_sec": 12.92,
+     "duration_sec": 3.64,
+     "line": "يبقى two e to the two x، (a)."
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "audio": "audio/problem-44.mp3",
+   "duration_sec": 20.16,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=\\ln(3x)",
+     "narration_ar": "ln جواها 3x. الطريقة المباشرة: مشتقة اللي جوه على اللي جوه.",
+     "start_sec": 0.0,
+     "duration_sec": 6.8,
+     "line": "ln جواها three x. الطريقة المباشرة: derivative اللي جوه على اللي جوه."
+    },
+    {
+     "katex": "\\dfrac{3}{3x}",
+     "narration_ar": "مشتقة 3x هي 3، فنكتب 3 على 3x.",
+     "start_sec": 6.8,
+     "duration_sec": 4.52,
+     "line": "derivative three x هي three، فنكتب three على three x."
+    },
+    {
+     "katex": "f'(x)=\\dfrac{1}{x}",
+     "narration_ar": "الـ 3 بتتشال، يفضل 1 على x، (a). ولاحظ: الرقم الثابت جوه الـ ln مالهوش أي تأثير.",
+     "start_sec": 11.32,
+     "duration_sec": 8.84,
+     "line": "الـ three بتتشال، يفضل one على x، (a). ولاحظ: الرقم الثابت جوه الـ ln مالوش أي تأثير."
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "audio": "audio/problem-45.mp3",
+   "duration_sec": 15.6,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=e^{x^{2}}",
+     "narration_ar": "e مرفوعة لـ x تربيع، مش لـ x. فالـ chain rule لازمة.",
+     "start_sec": 0.0,
+     "duration_sec": 6.12,
+     "line": "e مرفوعة لـ x squared، مش لـ x. فالـ chain rule لازمة."
+    },
+    {
+     "katex": "u'=2x",
+     "narration_ar": "u = x تربيع، ومشتقتها 2x.",
+     "start_sec": 6.12,
+     "duration_sec": 4.8,
+     "line": "u equals x squared، وderivative بتاعتها two x."
+    },
+    {
+     "katex": "f'(x)=2xe^{x^{2}}",
+     "narration_ar": "يبقى 2x e أس (x تربيع)، (d).",
+     "start_sec": 10.92,
+     "duration_sec": 4.68,
+     "line": "يبقى two x e to the (x squared)، (d)."
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "audio": "audio/problem-46.mp3",
+   "duration_sec": 13.44,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=\\ln\\left(x^{2}+1\\right)",
+     "narration_ar": "ln جواها تربيعي. نفس القاعدة: مشتقة اللي جوه على اللي جوه.",
+     "start_sec": 0.0,
+     "duration_sec": 5.84,
+     "line": "ln جواها polynomial. نفس الـ rule: derivative اللي جوه على اللي جوه."
+    },
+    {
+     "katex": "u'=2x",
+     "narration_ar": "مشتقة (x تربيع + 1) هي 2x.",
+     "start_sec": 5.84,
+     "duration_sec": 3.56,
+     "line": "derivative (x squared plus one) هي two x."
+    },
+    {
+     "katex": "f'(x)=\\dfrac{2x}{x^{2}+1}",
+     "narration_ar": "يبقى 2x على (x تربيع + 1)، (a).",
+     "start_sec": 9.4,
+     "duration_sec": 4.04,
+     "line": "يبقى two x على (x squared plus one)، (a)."
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "audio": "audio/problem-47.mp3",
+   "duration_sec": 20.36,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=e^{x}\\ln x",
+     "narration_ar": "دالتين مختلفتين مضروبين: exponential في log. product rule.",
+     "start_sec": 0.0,
+     "duration_sec": 6.04,
+     "line": "two functions مختلفين مضروبين: exponential في log. product rule."
+    },
+    {
+     "katex": "e^{x}\\ln x",
+     "narration_ar": "الأول: e أس x في ln x.",
+     "start_sec": 6.04,
+     "duration_sec": 3.84,
+     "line": "الـ first: e to the x في ln x."
+    },
+    {
+     "katex": "e^{x}\\cdot\\dfrac{1}{x}",
+     "narration_ar": "التاني: e أس x في 1 على x.",
+     "start_sec": 9.88,
+     "duration_sec": 3.36,
+     "line": "الـ second: e to the x في one على x."
+    },
+    {
+     "katex": "f'(x)=e^{x}\\left(\\ln x+\\dfrac{1}{x}\\right)",
+     "narration_ar": "ناخد e أس x عامل مشترك: e أس x في (ln x + 1/x)، (c).",
+     "start_sec": 13.24,
+     "duration_sec": 7.12,
+     "line": "ناخد e to the x common factor: e to the x في (ln x plus one over x)، (c)."
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "audio": "audio/problem-48.mp3",
+   "duration_sec": 15.48,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=x^{4}",
+     "narration_ar": "f double prime معناها: نشتق، وبعدين نشتق تاني. مش نشتق مرة ونقف.",
+     "start_sec": 0.0,
+     "duration_sec": 6.76,
+     "line": "f double prime معناها: نشتق، وبعدين نشتق تاني. مش نشتق مرة ونقف."
+    },
+    {
+     "katex": "f'(x)=4x^{3}",
+     "narration_ar": "الأولى: 4x تكعيب.",
+     "start_sec": 6.76,
+     "duration_sec": 2.72,
+     "line": "الأولى: four x cubed."
+    },
+    {
+     "katex": "f''(x)=12x^{2}",
+     "narration_ar": "التانية: نشتق 4x تكعيب → 12x تربيع، (c).",
+     "start_sec": 9.48,
+     "duration_sec": 6.0,
+     "line": "التانية: نشتق four x cubed، فيطلع twelve x squared، (c)."
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "audio": "audio/problem-49.mp3",
+   "duration_sec": 11.32,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=\\sin x",
+     "narration_ar": "مرتين اشتقاق، ومتابعة الإشارات هي كل السؤال.",
+     "start_sec": 0.0,
+     "duration_sec": 4.32,
+     "line": "two derivatives ورا بعض، ومتابعة الإشارات هي كل السؤال."
+    },
+    {
+     "katex": "f'(x)=\\cos x",
+     "narration_ar": "الأولى: cos x.",
+     "start_sec": 4.32,
+     "duration_sec": 2.2,
+     "line": "الأولى: cos x."
+    },
+    {
+     "katex": "f''(x)=-\\sin x",
+     "narration_ar": "التانية: مشتقة cos هي minus sin، (d).",
+     "start_sec": 6.52,
+     "duration_sec": 4.8,
+     "line": "التانية: derivative cos هي minus sin، (d)."
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "audio": "audio/problem-50.mp3",
+   "duration_sec": 17.32,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=e^{2x}",
+     "narration_ar": "الـ derivative التانية لـ exponential بتحافظ على الشكل، وبتضاعف المعامل كل مرة.",
+     "start_sec": 0.0,
+     "duration_sec": 6.44,
+     "line": "الـ derivative التانية لـ exponential بتحافظ على الشكل، وبتضاعف الـ coefficient كل مرة."
+    },
+    {
+     "katex": "f'(x)=2e^{2x}",
+     "narration_ar": "الأولى: 2 e أس 2x.",
+     "start_sec": 6.44,
+     "duration_sec": 3.12,
+     "line": "الأولى: two e to the two x."
+    },
+    {
+     "katex": "f''(x)=4e^{2x}",
+     "narration_ar": "التانية: نشتق تاني، فيطلع 2 في 2 = 4 e أس 2x، (c).",
+     "start_sec": 9.56,
+     "duration_sec": 7.76,
+     "line": "التانية: نشتق تاني، فيطلع two في two equals four e to the two x، (c)."
+    }
+   ]
+  }
+ ],
+ "total_runtime_sec": 844.2,
+ "total_mmss": "14:04"
+}
